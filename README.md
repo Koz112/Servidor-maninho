@@ -1,0 +1,2 @@
+# Servidor-maninho
+MINECRAFT
